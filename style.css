@@ -1,30 +1,7 @@
-.firstheading{
-    color: gold;
-    background-color: black;
-    border-color: cornsilk;
+body {
+  background-image: url("background-image.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
-.fieldset1{
-    color:black;
-    text-align:center;
-    
-}
-#mobile{
-    border-color: aqua;
-    background-color: whitesmoke;
-
-}
-#name{
-    color:cornflowerblue;
-}
-.num,.name{
-    color:lightgray;
-    border-color: brown;
-
-}
-
-.body{
-    background-image: url('background-image.jpg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
- }
