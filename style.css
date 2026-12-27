@@ -4,6 +4,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  text-align: center;
   background: url("background-image.jpg") center / cover no-repeat;
   color: #2b1d24;
   font-family: system-ui, -apple-system, sans-serif;
@@ -14,6 +15,11 @@ form,
 .card,
 .container {
   margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
   background: rgba(255, 250, 246, 0.9);
   color: #2b1d24;
   padding: 24px 28px;
@@ -23,10 +29,19 @@ form,
 
 h1, h2, h3, .title {
   color: #8f1d4c;
+  margin: 0;
 }
 
 label {
   color: #4a353f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+input {
+  text-align: center;
 }
 
 button,
