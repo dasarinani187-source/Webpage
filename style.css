@@ -9,8 +9,8 @@
     
 }
 #mobile{
-    color: limegreen;
-    background-color: mediumblue;
+    border-color: aqua;
+    background-color: whitesmoke;
 
 }
 #name{
@@ -24,5 +24,4 @@
 .body{
  background-image: url(https://kommodo.ai/i/VLEfjwHUDzoSB2Wrro1Q);
 
- 
-}
+ }
