@@ -1,10 +1,12 @@
 .firstheading{
     color: gold;
     background-color: black;
-
+    border-color: cornsilk;
 }
 .fieldset1{
     color:black;
+    text-align:center;
+    
 }
 #mobile{
     color: limegreen;
@@ -21,4 +23,6 @@
 }
 .body{
  background-image: url(https://kommodo.ai/i/VLEfjwHUDzoSB2Wrro1Q);
+
+ 
 }
