@@ -5,6 +5,8 @@ body {
   justify-content: center;
   align-items: center;
   background: url("background-image.jpg") center / cover no-repeat;
+  color: #2b1d24;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
 form,
@@ -12,4 +14,32 @@ form,
 .card,
 .container {
   margin: 0 auto;
+  background: rgba(255, 250, 246, 0.9);
+  color: #2b1d24;
+  padding: 24px 28px;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(43, 29, 36, 0.18);
+}
+
+h1, h2, h3, .title {
+  color: #8f1d4c;
+}
+
+label {
+  color: #4a353f;
+}
+
+button,
+input[type="submit"] {
+  background: #b0245e;
+  color: #fffaf6;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  background: #8f1d4c;
 }
