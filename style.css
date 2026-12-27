@@ -1,9 +1,10 @@
 .firstheading{
+    color: gold;
     background-color: black;
 
 }
 .fieldset1{
-    color:aqua;
+    color:black;
 }
 #mobile{
     color: limegreen;
@@ -12,4 +13,9 @@
 }
 #name{
     color:cornflowerblue;
+}
+.num,.name{
+    color:lightgray;
+    border-color: brown;
+
 }
