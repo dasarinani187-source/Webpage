@@ -5,13 +5,14 @@
     <title>nani</title>
 </head>
 <body>
-    <h1><marquee direction="right"; color="red">welcome, claim upto ₹2000
+    <h1><marquee direction="right"; style="color:red">welcome, claim upto ₹2000
     </marquee></h1>
 <fieldset>
-<form>
-    <legend>congratulationsyou won ₹2000</legend>
-    mobile number
-    <input type="number"; placeholder="phonepenumber"; length="10">
+
+    <legend>congratulations you won ₹2000</legend>
+   <form><label for="mobile">mobile number:</label>
+    <input type="number" id="mobile" placeholder="phonepenumber" maxlength="10" pattern="[0-9]{10}" required><br>
+    <label for="name">Full Name</label><input type="text" id="name" placeholder="upiName" maxlength="25" required >
 </form>
 </fieldset>
     
