@@ -1,7 +1,17 @@
 body {
-  background-image: url("https://kommodo.ai/i/VLEfjwHUDzoSB2Wrro1Q");
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("background-image.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
+}
+
+.container {
+  max-width: 900px;
+  margin: 48px auto;
+  padding: 24px;
+  background: rgba(255, 252, 247, 0.88);
+  border-radius: 12px;
 }
